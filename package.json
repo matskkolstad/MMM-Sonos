@@ -29,7 +29,7 @@
   "license": "MIT",
   "dependencies": {
     "node-vibrant": "^4.0.4",
-    "sonos": "^1.14.3"
+    "sonos": "^1.14.4"
   },
   "overrides": {
     "axios": "^1.13.1",
